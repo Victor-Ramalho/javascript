@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imigração</title>
+</head>
+<body>
+    <h1>Controle de Imigração</h1>
+    <p>País de Origem: <input type="text" name="txtpais" id="txtpais"></p>
+    <input type="button" value="Verificar" onclick="Verificar()">
+
+    <div id="res"></div>
+
+    <script>
+      function Verificar() {
+        var txtp = document.getElementById('txtpais')
+
+        var res = document.getElementById('res')
+
+        var pais = txtp.value
+
+        if (pais == 'Brasil') {
+          pais = 'Brasileiro'
+        } else {
+          pais = 'Extrangeiro'
+        }
+        res.innerHTML = `Você é <strong>${pais}</strong>`
+      }
+    </script>
+</body>
+</html>
